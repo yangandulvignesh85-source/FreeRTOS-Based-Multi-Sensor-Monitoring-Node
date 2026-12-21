@@ -1,0 +1,5 @@
+FreeRTOS
+- Task management.
+- Queue implementation.
+- Semaphore implementation.
+- RTOS configuration.
