@@ -1,0 +1,4 @@
+Core
+- Main application code.
+- Main initialization.
+- STM32 peripheral configuration.
