@@ -99,13 +99,13 @@ The system is planned around four primary tasks.
 - Laboratory environment monitoring.
 - Warehouse environmental monitoring.
 
-## 10. Expected Outcome
+## 9. Expected Outcome
 
 A working STM32-based environmental monitoring node capable of collecting multiple sensor readings and managing monitoring operations through FreeRTOS multitasking.
 
 The final implementation will demonstrate Embedded C programming, STM32 peripheral interfacing, real-time task scheduling, interrupt handling and inter-task communication.
 
-## 11. Project Status
+## 10. Project Status
 
 Currently under development.
 
